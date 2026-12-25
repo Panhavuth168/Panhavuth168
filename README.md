@@ -1,22 +1,20 @@
-## Hi there 👋
-# I'm a ICT student at CADT🧑‍🎓
-- Major in cybersecurity
-- First year ICT student 
-- Currently learning C program
+# My Digital Literacy & AI Portfolio
 # About me🕵️
-- Currently a freshman in university
-- Fast learner
-- love to solve problem
-- Interest: wants to learn more
-- Goal: Programmer at wall street
-# Currently learning🧑‍🏫
-- AI digital literacy
-- Linear algebra
-- C program & Algorithms
-- Problem solving & Critical thinking
-- Fundamental programming
+- Hi I'm Vorn Panhavuth, I'm an ICT student at CADT cambodia.
+- I'm a Fast learner and I love solving problem, also major in cybersecurity.
+# What I learned🧑‍🏫
+- How to verify AI output: verify source link...
+- prompt engineering
+- AI ethic & governance
+- PEER review
+- Citation
+# Tools I used
+- Zotero: saved and cited sources.
+- Semantic scholar: Research papers and citation.
+- Perplexity: AI chat bot and cited sources.
+- Notebook LM: Provide answers with sources.
 # Connect with me🤝
-- Pibogrip (TikTok)💎
-- Vuth panha (Facebook)🌐
+- 💎TikTok: https://www.tiktok.com/@vorn.panhavuth
+- 🌐Facebook: https://www.facebook.com/share/1Cbm1ftJic/?mibextid=wwXIfr
 # Motive
 - "Learn today, practice tommorrow"
