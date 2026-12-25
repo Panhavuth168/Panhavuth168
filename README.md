@@ -14,7 +14,7 @@
 - Perplexity: AI chat bot and cited sources.
 - Notebook LM: Provide answers with sources.
 # Connect with me🤝
-- 💎TikTok: https://www.tiktok.com/@vorn.panhavuth
+- 💎TikTok: https://www.tiktok.com/@pibogrip7
 - 🌐Facebook: https://www.facebook.com/share/1Cbm1ftJic/?mibextid=wwXIfr
 # Motive
 - "Learn today, practice tommorrow"
