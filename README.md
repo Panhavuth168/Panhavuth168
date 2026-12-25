@@ -1,17 +1,21 @@
 ## Hi there 👋
-wassup
-
-<!--
-**Panhavuth168/Panhavuth168** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# I'm a ICT student at CADT🧑‍🎓
+- Major in cybersecurity
+- First year ICT student 
+- Currently learning C program
+# About me🕵️
+- I have graduate high school in 2025-2026
+- Currently a freshman in university
+- Fast learner
+- Goal: learn enough to be able to use what I learn.
+# Currently learning🧑‍🏫
+- AI digital literacy
+- Linear algebra
+- C program & Algorithms
+- Problem solving & Critical thinking
+- Fundamental programming
+# Connect with me🤝
+- Pibogrip (TikTok)💎
+- Vuth panha (Facebook)🌐
+# Motive
+- "Learn today, practice tommorrow"
